@@ -24,20 +24,9 @@ point int y = ref x
 ```
 3: if I want an array of size of 3, of integers, named `x` that has those values : [1, 2, 3]
 ```
-point int x = malloc(sizeof(int) * 3)
-x[0] = 1
-x[1] = 2
-x[2] = 3
+3 int x = {1, 2, 3}
 ```
 4: if I want a string, named `x`, with the value of `"Hello, World!"` (C way)
 ```
 point char x = "Hello, World!"
-```
-5: if I want a string, named `x`, with the value of `"Hello, World!"` (Calcium way, better when wanting dynamic strings)
-```
-# Header
-import "string.ca"
-
-# [...] in a function
-string struct x = string.create("Hello, World!")
 ```
